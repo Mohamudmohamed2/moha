@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>School Management System</title>
+  <link rel="stylesheet" href="just.css">
+</head>
+<body>
+
+<div class="app">
+  <h1>School Management System</h1>
+  <p class="subtitle">Modern Student Registration</p>
+
+  <form id="studentForm">
+
+    <div class="input-group">
+      <input type="text" id="name" required>
+      <label>Student Name</label>
+    </div>
+
+    <div class="input-group">
+      <input type="number" id="age" required>
+      <label>Age</label>
+    </div>
+
+    <div class="input-group">
+      <input type="text" id="parentName" required>
+      <label>Parent Name</label>
+    </div>
+
+    <div class="input-group">
+      <input type="text" id="phone" required>
+      <label>Parent Phone (min 3 digits)</label>
+    </div>
+
+    <div class="input-group">
+      <select id="classLevel" required>
+        <option value=""></option>
+        <option>Dugsi Hoose</option>
+        <option>Dugsi Dhexe</option>
+        <option>Dugsi Sare</option>
+      </select>
+      <label>School Level</label>
+    </div>
+
+    <div class="input-group" id="gradeGroup" style="display:none;">
+      <select id="grade">
+        <option value=""></option>
+        <option>Form 1 (F1)</option>
+        <option>Form 2 (F2)</option>
+        <option>Form 3 (F3)</option>
+        <option>Form 4 (F4)</option>
+      </select>
+      <label>Dugsi Sare Class</label>
+    </div>
+
+    <button type="submit">Register Student</button>
+    <p id="error"></p>
+  </form>
+
+  <h2>Registered Students</h2>
+  <div id="studentList"></div>
+</div>
+
+<script src="just .js"></script>
+</body>
+</html>
